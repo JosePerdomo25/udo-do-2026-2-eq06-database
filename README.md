@@ -13,7 +13,7 @@ Escuela de Ingeniería y Ciencias Aplicadas · Departamento de Ingeniería de Si
 
 - **Equipo:** 06
 - **Rol:** Base de datos
-- **Endpoint / superficie:** `POST /api/v1/db/schema`
+- **Endpoint / superficie:** POST /api/v1/db/schema
 
 ## Trabajo en este repositorio
 
@@ -23,14 +23,14 @@ Cada hito se cierra con un **issue** en este repo, incluyendo:
 
 - URL HTTPS del servicio
 - Enlace al OpenAPI
-- Resultado de `GET /health`
+- Resultado de GET /health
 - Commit o release demostrado
 - Nota breve de avance
 
 ## Arranque sugerido
 
 1. Clonar este repositorio.
-2. Copiar `.env.example` a `.env` y completar claves locales (no versionar `.env`).
+2. Copiar .env.example a .env y completar claves locales (no versionar .env).
 3. Abrir el issue **Hito 1** y registrar la evidencia de la primera demo.
 
 ## Integración
